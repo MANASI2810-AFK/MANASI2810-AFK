@@ -1,5 +1,5 @@
-
 <div align="center">
+  <img src="Manasi’s Dreamy Purple Coding Journey.png" width="100%" />
 
 # 💜 Hey, I'm Manasi!
 
@@ -52,11 +52,12 @@ I'm a passionate and curious learner exploring backend development, databases an
 
 </div>
 
+---
 
 ## 🤝 Let's Connect
 
-- 💼 [LinkedIn](https://www.linkedin.com/)
-- 🐙 [GitHub](https://github.com/)
+- 💼 [LinkedIn](YOUR_LINKEDIN_PROFILE_URL)
+- 🐙 [GitHub](https://github.com/MANASI2810-AFK)
 
 <div align="center">
 
