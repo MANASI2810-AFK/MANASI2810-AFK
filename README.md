@@ -52,29 +52,6 @@ I'm a passionate and curious learner exploring backend development, databases an
 
 </div>
 
----
-
-## 🚀 My Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| Travel Industry Analytics | Hotel booking and cancellation analysis | Python, SQL |
-| PMPML Bus Route Tracker | Bus route tracking concept | Python, Maps API |
-| Manasi Bakery | Bakery website concept | HTML, CSS, JavaScript |
-
-*Projects are ideas/in progress. I'll add repository links as I build and publish them.*
-
----
-
-## 🎯 My 2027 Goals
-
-- Strengthen Python and SQL.
-- Build real-world backend projects.
-- Improve problem-solving skills.
-- Become internship-ready.
-- Get my first opportunity in the tech industry.
-
----
 
 ## 🤝 Let's Connect
 
